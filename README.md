@@ -23,11 +23,11 @@ Here are some ideas to get you started:
 ### 📺 Latest YouTube Videos ![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCdxaLo9ALJgXgOUDURRPGiQ?style=social)
 
 <!-- YOUTUBE:START -->
+- [Week Target On Projects | Prohor.day  #productivity #buildinpublic](https://www.youtube.com/shorts/eWipjzyAoWM)
 - [I made this App to make myself productive | prohor.day](https://www.youtube.com/shorts/mXVy4-hVxsk)
 - [Figuring out Claude Motion Video.](https://www.youtube.com/shorts/EhNJ_ZQMGF0)
 - [Your day, done on purpose | prohor.day #productivity](https://www.youtube.com/shorts/-C6iTU28yyY)
 - [plan my day before it starts | prohor.day](https://www.youtube.com/shorts/Zdt4xwJLFWg)
-- [Share Your Day | Prohor.day](https://www.youtube.com/shorts/ZJAecl-SNVg)
 <!-- YOUTUBE:END -->
 
 ### ♥ Like my works and want to support me?
