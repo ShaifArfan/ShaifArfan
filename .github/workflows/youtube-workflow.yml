@@ -1,17 +1,24 @@
 name: Latest YouTube Videos
 on:
   schedule:
-    # Runs at 12:00 UTC every day. 
+    # Runs at 12:00 UTC every day.
     - cron: '0 12 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-readme-with-youtube:
     name: Update this repo's README with latest videos from YouTube
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: actions/checkout@v7
+      - uses: gautamkrishnar/blog-post-workflow@1.9.8
         with:
           comment_tag_name: "YOUTUBE"
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCdxaLo9ALJgXgOUDURRPGiQ"
+          max_post_count: 3
+          retry_count: 3
+          retry_wait_time: 10
+          commit_message: "Update latest YouTube videos"
