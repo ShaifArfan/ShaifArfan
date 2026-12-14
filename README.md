@@ -11,7 +11,7 @@ Here are some ideas to get you started:
 
 
 <p align="left">
-  <a href="https://www.youtube.com/@webcifar?sub_confirmation=1">
+  <a href="https://www.youtube.com/@webcifar">
     <img alt="Subscribe on YouTube" title="Subscribe to my YouTube channel" src="https://img.shields.io/badge/YouTube-Subscribe-E05D44?style=for-the-badge&logo=youtube&logoColor=white&labelColor=CE4630"/></a>
   <a href="https://github.com/shaifarfan?tab=followers">
     <img alt="GitHub followers" title="Followers on GitHub" src="https://img.shields.io/github/followers/shaifarfan?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=E1AD0E&labelColor=C79600"/></a>
@@ -36,4 +36,4 @@ Here are some ideas to get you started:
 [wcig]: http://instagram.com/cifarx
 [wctw]: http://x.com/TeamCifarX
 [wcwebsite]: http://webcifar.com
-[wyt]: https://www.youtube.com/@webcifar/
+[wyt]: https://www.youtube.com/@webcifar
