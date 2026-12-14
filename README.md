@@ -19,4 +19,4 @@ CEO of [CifarX](https://cifarx.com), a 14-person remote team that ships AI-nativ
 
 ---
 
-[X](https://x.com/shaifarfan08) · [Instagram](https://www.instagram.com/shaifarfan08) · [YouTube](https://www.youtube.com/@webcifar) · [cifarx.com](https://cifarx.com)
+[LinkedIn](https://www.linkedin.com/in/shaifarfan08) · [X](https://x.com/shaifarfan08) · [Instagram](https://www.instagram.com/shaifarfan08) · [YouTube](https://www.youtube.com/@webcifar) · [cifarx.com](https://cifarx.com)
