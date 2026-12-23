@@ -12,9 +12,9 @@ CEO of [CifarX](https://cifarx.com), a 14-person remote team that ships AI-nativ
 #### Latest videos
 
 <!-- YOUTUBE:START -->
+- [Opus 5.6 is out, and I&#39;m trying it for video.](https://www.youtube.com/shorts/ythSbQA3bUc)
 - [AI workflow I use to build software](https://www.youtube.com/watch?v=b8pkqDsE7uA)
 - [Week Target On Projects | Prohor.day  #productivity #buildinpublic](https://www.youtube.com/shorts/eWipjzyAoWM)
-- [I made this App to make myself productive | prohor.day](https://www.youtube.com/shorts/mXVy4-hVxsk)
 <!-- YOUTUBE:END -->
 
 ---
